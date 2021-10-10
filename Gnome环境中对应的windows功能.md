@@ -1,5 +1,5 @@
 # Gnome环境中对应的windows功能
-本文档及子文档均按**驿窗301条款**发布，**驿窗301条款**详细说明请参考这里：https://ycproject.cn/license/license.html
+(本文档及子文档均按**驿窗301条款**发布，**驿窗301条款**详细说明请参考这里：https://ycproject.cn/license/license.html)
 
 * 开始按钮：左上角的“活动”
 * 开始→程序：左上角 活动→view-app
